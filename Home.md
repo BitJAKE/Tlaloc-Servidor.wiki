@@ -5,6 +5,8 @@
 3. [Para quiénes es Tláloc](#para-quiénes-es-tláloc)
 4. [Quiénes desarrollaron Tláloc](#quiénes-desarrollaron-tláloc)
 
+<br>
+
 > **"Help Tip"**, puedes dar `ctrl + click` o `cmd + click` para abrir los enlaces en una nueva pestaña
 
 <br>
